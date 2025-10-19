@@ -1,0 +1,139 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{ 
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+.grid-container{
+    display: grid;
+    min-height: 100vh;
+    grid-template-areas: 
+      "header header"
+      "aside main"
+      "footer footer";
+      grid-template-columns: 200px 1fr;
+      grid-template-rows: auto 1fr auto;
+}
+
+.encabezado{
+    grid-area: header;
+    color: white;
+    padding: 15px 20px;
+    background-color: rgb(135, 79, 129);
+}
+
+.contenido-nav{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+.titulo-nav{
+    font-size: 2rem;
+}
+
+.sidebar{
+   grid-area: aside; 
+   background-color: rgb(205, 170, 187);
+   padding: 20px;
+}
+
+.sidebar h2{
+    font-size: 1rem;
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+
+}
+
+.sidebar ul{
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    gap: 6px;
+}
+
+.sidebar a{
+    text-decoration: none;
+    display: block;
+    color: black;
+}
+
+
+.grilla-productos{
+    grid-area: main;
+    background-color: rgb(230, 235, 237);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 20px;
+    gap: 15px;
+}
+
+.card-productos{
+    background-color: white;
+    min-height: 400px;
+    border: 1px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.imagen-container{
+    height: 60%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imagen-container img{
+width: 100%;
+height: 90%;
+ object-fit:cover;
+}
+
+.texto-producto{
+    padding: 8px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.desde{
+    font-size: 1rem;
+
+}
+
+.precio{
+color: #333;
+font-size: 2rem;
+margin-top: auto;
+}
+
+.btn-comprar{
+    background-color: rgb(20, 20, 73);
+    color: white;
+    padding: 10px;
+    text-align: center;
+    display: block;
+    text-decoration: none;
+}
+
+/* Efecto boton */
+.btn-comprar:hover{
+background-color: rgb(70, 24, 110);
+}
+
+.footer{
+    grid-area: footer;
+    text-align: center;
+    font-size: 0,7rem;
+    padding: 10px;
+    color: rgb(162, 183, 183);
+    background-color: rgb(60, 47, 72);
+}
